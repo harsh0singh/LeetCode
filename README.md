@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0771-jewels-and-stones](https://github.com/harsh0singh/LeetCode/tree/master/0771-jewels-and-stones) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/harsh0singh/LeetCode/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/harsh0singh/LeetCode/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/harsh0singh/LeetCode/tree/master/3739-count-subarrays-with-majority-element-ii) |
@@ -101,4 +102,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3620-network-recovery-pathways](https://github.com/harsh0singh/LeetCode/tree/master/3620-network-recovery-pathways) |
+## String
+|  |
+| ------- |
+| [0771-jewels-and-stones](https://github.com/harsh0singh/LeetCode/tree/master/0771-jewels-and-stones) |
 <!---LeetCode Topics End-->
