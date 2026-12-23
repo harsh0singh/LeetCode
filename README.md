@@ -107,9 +107,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/harsh0singh/LeetCode/tree/master/0020-valid-parentheses) |
 | [0771-jewels-and-stones](https://github.com/harsh0singh/LeetCode/tree/master/0771-jewels-and-stones) |
 ## Simulation
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/harsh0singh/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/harsh0singh/LeetCode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/harsh0singh/LeetCode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
